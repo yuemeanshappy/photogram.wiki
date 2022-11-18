@@ -1,1 +1,37 @@
-Color correction
+### Overview
+There are three approaches we can use to correct image colors.
+* Use [darktable](https://www.darktable.org/install/) (GUI, free)
+* Use [Adobe Lightroom](https://www.adobe.com/products/photoshop-lightroom.html) (GUI, paid)
+* Use [DCamProf](https://github.com/Beep6581/dcamprof) (command line) to create color profile and use [darktable-cli](https://darktable-org.github.io/dtdocs/en/special-topics/program-invocation/darktable-cli/) (command line version of darktable)
+
+The merits of the first two approaches are user-friendly since these two software are both graphical user interface and do not require any command lines knowledge. However, it might become very repetitive and boring if we have more than 10 sets of images that need to do color correction. (We need to click 10 times and wait for the results.)
+
+
+### 1. Use darktable
+Please refer to the youtube video [here](https://www.youtube.com/watch?v=K9R9b68UOFM&t=118s).\
+2:30 - 3:30: Create a color profile from XRite Color Checker.\
+12:00 - end: Apply the color profile to images.
+
+### 2. Use Adobe Lightroom
+Prerequisite software: XRite Color Checker Camera Calibration and Adobe DNG converter
+
+**step 1: create a color profile**
+* open Adobe Lightroom, click on `File` > `Plug-in Manager` > `add`
+* navigate to `Library` > `Application Support` > `Adobe` > `Lightroom` > `Modules` > `XRiteColorCameraCalibration.Irplugin` > `Add Plug-in`
+* click on the color chart, then `File` > `Export with preset` > Choose `Xrite presets` from the drop down menu
+* name the profile and `export`
+
+**step 2: apply the color profile to all images and export color-calibrated images**
+* open Adobe Lightroom, select `Development`
+* select the first photo, and choose the color profile created in the last step in `Basic` > `profile`
+* select all photos and click `synchronize`, choose `Treatment & profile` and `color calibration`
+* select all photos and click `File` > `Export`
+
+
+### 3. Use command lines
+create color profiles: [DCamProf](https://github.com/Beep6581/dcamprof)\
+do color correction: [darktable-cli](https://darktable-org.github.io/dtdocs/en/special-topics/program-invocation/darktable-cli/) (command line version of darktable)
+
+
+
+
