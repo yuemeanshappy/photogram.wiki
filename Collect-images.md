@@ -1,0 +1,1 @@
+The procedure of the camera set up and image capture.
