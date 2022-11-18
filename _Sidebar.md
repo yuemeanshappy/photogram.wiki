@@ -1,11 +1,11 @@
 I. Important background info
 
 II. Procedure
-> 0. Collect images
-> 1. Convert image format to DNG
-> 2. Color correction
-> 3. Image clustering
-> 4. Focus stacking
-> 5. Build 3D models
+1. Collect images
+2. Convert image format to DNG
+3. [Color correction](https://github.com/yuemeanshappy/photogram/wiki/Color-correction)
+4. Image clustering
+5. Focus stacking
+6. Build 3D models
 
 III. Automated pipeline scripts
