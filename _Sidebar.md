@@ -1,4 +1,3 @@
-Important Background Info
 0. Collect images
 1. Convert image format to DNG
 2. Color correction
