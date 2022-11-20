@@ -29,11 +29,25 @@ Prerequisite software: XRite Color Checker Camera Calibration and Adobe DNG conv
 
 
 ### 3. Use command lines
-create color profiles: 
+**step1: create color profiles**
 * [DCamProf](https://github.com/Beep6581/dcamprof)
-* [ColorChecker Camera Calibration](https://calibrite.com/us/software-downloads/) 
-do color correction: [darktable-cli](https://darktable-org.github.io/dtdocs/en/special-topics/program-invocation/darktable-cli/) (command line version of darktable)
+* OR [ColorChecker Camera Calibration](https://calibrite.com/us/software-downloads/)
 
+DCamProf installation on Mac Terminal meets some errors that cannot be fixed...
+
+Use ColorChecker Camera Calibration software:
+* Open the software, drag your image of color checker (.DNG OR .tiff)
+* Click `Create Profile`, which will automatically detect the color checker in an image
+* Rename the name of profile and save it (in .dcp format if using .dng image input, in .icc format if using .tiff image input)
+
+**step2: do color correction**
+[darktable-cli](https://darktable-org.github.io/dtdocs/en/special-topics/program-invocation/darktable-cli/) (command line version of darktable)
+```{bash}
+/Applications/darktable.app/Contents/MacOS/darktable-cli  dir_input_image dir_xmp_file dir_output_image --icc-file dir_to_color_profile   
+
+# output image format does not support .DNG, .CR3, so use .tif as the output format
+# could also set --width 5400 --height 3600 of the image
+```
 
 
 
