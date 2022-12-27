@@ -1,5 +1,5 @@
 ### Overview
-There are three approaches we can use to correct image colors.
+There are three approaches we can use to calibrate image colors.
 * Use [darktable](https://www.darktable.org/install/) (GUI, free)
 * Use [Adobe Lightroom](https://www.adobe.com/products/photoshop-lightroom.html) (GUI, paid)
 * **(preferred)** Use [DCamProf](https://github.com/Beep6581/dcamprof) (command line) OR [ColorChecker Camera Calibration](https://calibrite.com/us/software-downloads/) (GUI, companied by XRite Color Checker) to create color profile. Then use [darktable-cli](https://darktable-org.github.io/dtdocs/en/special-topics/program-invocation/darktable-cli/) (command line version of darktable) to do color calibration.
