@@ -1,4 +1,4 @@
-I. Important background info
+I. [Important background info](https://github.com/yuemeanshappy/photogram/wiki/Important-background-info)
 
 II. Procedure
 1. [Collect images](https://github.com/yuemeanshappy/photogram/wiki/Collect-images)
