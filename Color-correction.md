@@ -2,7 +2,7 @@
 There are three approaches we can use to correct image colors.
 * Use [darktable](https://www.darktable.org/install/) (GUI, free)
 * Use [Adobe Lightroom](https://www.adobe.com/products/photoshop-lightroom.html) (GUI, paid)
-* Use [DCamProf](https://github.com/Beep6581/dcamprof) (command line) OR [ColorChecker Camera Calibration](https://calibrite.com/us/software-downloads/) (GUI, companied by XRite Color Checker) to create color profile. Then use [darktable-cli](https://darktable-org.github.io/dtdocs/en/special-topics/program-invocation/darktable-cli/) (command line version of darktable) to do color calibration.
+* **(preferred)** Use [DCamProf](https://github.com/Beep6581/dcamprof) (command line) OR [ColorChecker Camera Calibration](https://calibrite.com/us/software-downloads/) (GUI, companied by XRite Color Checker) to create color profile. Then use [darktable-cli](https://darktable-org.github.io/dtdocs/en/special-topics/program-invocation/darktable-cli/) (command line version of darktable) to do color calibration.
 
 The merits of the first two approaches are user-friendly since these two software are both graphical user interface and do not require any command lines knowledge. However, it might become very repetitive and boring if we have more than 10 sets of images that need to do color correction. (We need to click 10 times and wait for the results.)
 
@@ -43,7 +43,7 @@ Use ColorChecker Camera Calibration software:
 **step2: do color correction**
 [darktable-cli](https://darktable-org.github.io/dtdocs/en/special-topics/program-invocation/darktable-cli/) (command line version of darktable)
 ```{bash}
-/Applications/darktable.app/Contents/MacOS/darktable-cli  dir_input_image dir_xmp_file dir_output_image --icc-file dir_to_color_profile   
+/Applications/darktable.app/Contents/MacOS/darktable-cli  input_image_dir xmp_file_dir output_image_dir --icc-file color_profile_dir   
 
 # output image format does not support .DNG, .CR3, so use .tif as the output format
 # could also set --width 5400 --height 3600 of the image
