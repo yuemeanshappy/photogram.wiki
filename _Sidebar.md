@@ -1,7 +1,7 @@
 I. Important background info
 
 II. Procedure
-1. Collect images
+1. [Collect images](https://github.com/yuemeanshappy/photogram/wiki/Collect-images)
 2. Convert image format to DNG
 3. [Color correction](https://github.com/yuemeanshappy/photogram/wiki/Color-correction)
 4. Image clustering
