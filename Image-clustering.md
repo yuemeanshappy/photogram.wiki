@@ -1,1 +1,1 @@
-Cluster images
+Images clustering is based on time intervals. The time interval within each rotation is shorter than the time interval between two rotations. In this way, we can cluster images based on rotations (0° - 360°)and angels (top-down, horizontal and bottom-up).
