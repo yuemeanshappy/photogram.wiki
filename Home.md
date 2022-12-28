@@ -5,4 +5,4 @@ Here you can find
 * procedure to build 3D models with photogrammetry
 * automated pipeline scripts
 
-Hope you find they are useful for you to build 3D models!
+Hope this tutorial is useful for you to build 3D models!
