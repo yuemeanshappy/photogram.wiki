@@ -90,3 +90,5 @@ Randomly choose three images. Clik the image > Add markers on the start and end 
 * Go to `File` > `Export` > `Export model` > choose `obj` extension and `Save` > Select `Export Texture` as JPEG and export vertex color as well.
 * Upload ply file in github and copy the URL. Open URL in [Online 3D Viewer website](https://3dviewer.net/). Share with Link or Embedding code from the website.
 
+# Reference
+Leménager, M., Burkiewicz, J., Schoen, D.J., Joly, S., 2022. Studying flowers in 3D using photogrammetry. New Phytol. nph.18553. [https://doi.org/10.1111/nph.18553](https://nph.onlinelibrary.wiley.com/doi/full/10.1111/nph.18553)
