@@ -6,6 +6,6 @@ II. Procedure
 3. [Color calibration](https://github.com/yuemeanshappy/photogram/wiki/Color-calibration)
 4. [Image clustering](https://github.com/yuemeanshappy/photogram/wiki/Image-clustering)
 5. [Focus stacking](https://github.com/yuemeanshappy/photogram/wiki/Focus-stacking)
-6. Build 3D models
+6. [Build 3D models](https://github.com/yuemeanshappy/photogram/wiki/Build-3D-models)
 
 III. Automated pipeline scripts
