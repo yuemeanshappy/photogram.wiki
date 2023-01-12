@@ -24,8 +24,8 @@ We can fill the object in white color and fill the background with black color. 
 - **Use masking function in Agisoft MetaShape by following the steps bellow**\
 This approach requires images to be in the same size and the same resolution. Therefore, we can use Photoshop to resize the images (dimensions: 5400 * 3600, resolution: 1520 * 1520, why? because the raw file has the similar size of dimensions and the same resolution )and set the output file format as tiff. 
 IMPORTANT: need to choose the correct profile when open the dng file in Camera raw and use this and embed profile when save image. The color profile in red square should be the same.
-<img src="https://github.com/yuemeanshappy/photogram/blob/main/images/photoshop.png" width="500" height="300">
-<img src="https://github.com/yuemeanshappy/photogram/blob/main/images/photoshop_profile_choice.png" width="500" height="300">
+<img src="https://github.com/yuemeanshappy/photogram/blob/main/images/photoshop.png" width="250" height="150">
+<img src="https://github.com/yuemeanshappy/photogram/blob/main/images/photoshop_profile_choice.png" width="250" height="150">
 
 ### 1. get the size and dimension of raw images
 ```{python}
