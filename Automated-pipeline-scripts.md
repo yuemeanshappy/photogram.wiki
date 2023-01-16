@@ -27,7 +27,7 @@ done
 
 # 2. cluster images using a python script, do focus stacking using helicon focus and then do photo resize using `brew install imagemagick`
 for i in `cat folder_name.txt`
-    do python3 cluster_photos_by_time_interval.py -i ./auto_photogram/${i}/after_calibrations -o ./auto_photogram/${i}/photo_cluster &&
+    do python3 cluster_photos_by_time_intervals.py -i ./auto_photogram/${i}/after_calibrations -o ./auto_photogram/${i}/photo_cluster &&
     python3 helicon_focus.py -i ./auto_photogram/${i}/photo_cluster -o ./auto_photogram/${i}/after_focus_stacking &&
     cd ./auto_photogram/after_focus_stacking && ls -b1A | sed -e 's!.tiff!!' >> stacking_names.txt &&
     for i in `cat stacking_names.txt`
