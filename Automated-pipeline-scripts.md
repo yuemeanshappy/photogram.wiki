@@ -15,8 +15,8 @@ That's it. Now we need to create a color profile that will be used in color cali
 
 Ok. You are all set and are ready to use the scripts below to began your automated photogrammetry journey.
 
-### 1. use dark-cli to do color calibration
-```{bash}
+```{python}
+# 1. use darktable-cli to do color calibration
 for i in `cat folder_name.txt`
     do cd ./auto_photogram/${i} && ls *.CR3 | sed -e 's!.CR3!!' >> photo_names.txt && 
     for j in `cat photo_names.txt`
@@ -24,30 +24,17 @@ for i in `cat folder_name.txt`
     done
 done
 # photos after calibration will all be stored under after_calibration folder
-```
 
-### 2. cluster images using a python script
-```{bash}
-python3 cluster_photos_by_time_interval.py -i ./auto_photogram/after_calibrations -o ./auto_photogram/photo_cluster
-```
-
-### 3. do focus stacking
-```{bash}
-python3 helicon_focus.py -i ./auto_photogram/photo_cluster -o ./auto_photogram/after_focus_stacking
-```
-
-### 4. photo resizing
-```{bash}
-# install a photo resizing tool
-brew install imagemagick
-
-# get the name of each photo
-cd ./auto_photogram/after_focus_stacking
-ls -b1A | sed -e 's!.tiff!!' >> stacking_names.txt 
-
-# resize the original photo
-for i in `cat stacking_names.txt`
-    do convert ./auto_photogram/after_focus_stacking/${i}.tiff -resize 5300x3500! ./auto_photogram/after_focus_stacking/${i}.tiff
+# 2. cluster images using a python script, do focus stacking using helicon focus and then do photo resize using `brew install imagemagick`
+for i in `cat folder_name.txt`
+    do python3 cluster_photos_by_time_interval.py -i ./auto_photogram/${i}/after_calibrations -o ./auto_photogram/${i}/photo_cluster &&
+    python3 helicon_focus.py -i ./auto_photogram/${i}/photo_cluster -o ./auto_photogram/${i}/after_focus_stacking &&
+    cd ./auto_photogram/after_focus_stacking && ls -b1A | sed -e 's!.tiff!!' >> stacking_names.txt &&
+    for i in `cat stacking_names.txt`
+        do convert ./auto_photogram/after_focus_stacking/${i}.tiff -resize 5300x3500! ./auto_photogram/after_focus_stacking/${i}.tiff
+    done
 done
 # ! is to force resizing to the same dimension setting (by changing the original aspect ration)
 ```
+
+### Some checkpoints 
