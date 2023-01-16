@@ -87,8 +87,10 @@ Go to `workflow` > click `build texture` > use the default setting and click ok
 Randomly choose three images. Clik the image > Add markers on the start and end side of the ruler > Select the markers (e.g. point1 and point2, point3 and point4, point5 and point6) in the marker panel at the same time > add scale bar > set the distance between two markers > `update tranform`
 
 ## 6. Export model and sharing
-* Go to `File` > `Export` > `Export model` > choose `obj` extension and `Save` > Select `Export Texture` as JPEG and export vertex color as well.
+* Go to `File` > `Export` > `Export model` > choose `obj` or `ply` extension and `Save` > Select `Export Texture` as JPEG and export vertex color as well.
 * Upload ply file in github and copy the URL. Open URL in [Online 3D Viewer website](https://3dviewer.net/). Share with Link or Embedding code from the website.
+* Or upload obj, mtl and jpg file to [sketchfab](https://sketchfab.com/) and edit the 3D setting (set `shadeless` in `shading` and set `off` in `vertex color`)
+
 
 # Reference
 Leménager, M., Burkiewicz, J., Schoen, D.J., Joly, S., 2022. Studying flowers in 3D using photogrammetry. New Phytol. nph.18553. [https://doi.org/10.1111/nph.18553](https://nph.onlinelibrary.wiley.com/doi/full/10.1111/nph.18553)
