@@ -37,4 +37,4 @@ done
 # ! is to force resizing to the same dimension setting (by changing the original aspect ration)
 ```
 
-### Some checkpoints 
+### A python or bash script with some checkpoints 
