@@ -21,6 +21,8 @@
 ### texture
 
 ### color
+Colors of 3D models can come from two sources: vertex color or texture color.\
+![vertex color on and off comparison](https://github.com/yuemeanshappy/photogram/blob/main/images/with%20and%20without%20vertex%20color.gif)
 
 ## 3D model formats
 ### ply format
