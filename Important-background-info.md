@@ -37,6 +37,6 @@ obj file stores two types of information: 1) coordinates of geometric vertices i
     In summary, with `f`, we can correlate the actual color in a pixel with the color of a vertex. The process of mapping an image to a 3D model is called **UV mapping**.
 
 - **mtl file**\
-mtl (material template library) file just stores three values. `Ka`: ambient color which represents the darkness, `Kb` diffuse color which represents the reflection, and `Ks` specular color which also represents the reflection.
+mtl (material template library) file just stores three values. `Ka`: ambient color which represents the shading, `Kb` diffuse color which represents the diffuse reflection, and `Ks` specular color which also represents the specular reflection.
 
 ## References
