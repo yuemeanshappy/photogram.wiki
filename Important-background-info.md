@@ -40,3 +40,5 @@ obj file stores two types of information: 1) coordinates of geometric vertices i
 mtl (material template library) file just stores three values. `Ka`: ambient color which represents the shading, `Kb` diffuse color which represents the diffuse reflection, and `Ks` specular color which also represents the specular reflection.
 
 ## References
+1. Wavefront .obj file. Wikipedia. https://en.wikipedia.org/wiki/Wavefront_.obj_file#Material_template_library
+2. UV mapping. Wikipedia. https://en.wikipedia.org/wiki/UV_mapping
